@@ -1,0 +1,5 @@
+Quarto;disponivel(d)/Não disponível(nd)
+232;nd
+111;nd
+452;d
+444;d
